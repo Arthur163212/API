@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Busca de CEP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+
+  <main class="container">
+    <header class="header">
+      <div class="label">// API ViaCEP</div>
+      <h1>Busca<br><span>de CEP</span></h1>
+    </header>
+
+    <section class="search-box">
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="cep"
+          placeholder="00000-000"
+          maxlength="9"
+          autocomplete="off"
+        />
+        <button id="btn-buscar">Buscar</button>
+      </div>
+      <p id="erro" class="erro hidden"></p>
+    </section>
+
+    <section id="resultado" class="resultado hidden">
+      <div class="resultado-grid">
+        <div class="card" id="card-rua">
+          <span class="card-label">Rua</span>
+          <span class="card-value" id="val-rua">—</span>
+        </div>
+        <div class="card" id="card-bairro">
+          <span class="card-label">Bairro</span>
+          <span class="card-value" id="val-bairro">—</span>
+        </div>
+        <div class="card" id="card-cidade">
+          <span class="card-label">Cidade</span>
+          <span class="card-value" id="val-cidade">—</span>
+        </div>
+        <div class="card" id="card-estado">
+          <span class="card-label">Estado</span>
+          <span class="card-value" id="val-estado">—</span>
+        </div>
+        <div class="card" id="card-cep">
+          <span class="card-label">CEP</span>
+          <span class="card-value" id="val-cep">—</span>
+        </div>
+        <div class="card" id="card-ddd">
+          <span class="card-label">DDD</span>
+          <span class="card-value" id="val-ddd">—</span>
+        </div>
+        <div class="card wide" id="card-ibge">
+          <span class="card-label">Código IBGE</span>
+          <span class="card-value" id="val-ibge">—</span>
+        </div>
+        <div class="card wide" id="card-gia">
+          <span class="card-label">GIA</span>
+          <span class="card-value" id="val-gia">—</span>
+        </div>
+      </div>
+    </section>
+
+    <div id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <span>Consultando...</span>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
